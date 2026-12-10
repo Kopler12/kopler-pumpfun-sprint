@@ -418,3 +418,4 @@ await runBot({
     return orders;
   },
 });
+// Prinsip bot ini: lebih baik melewatkan peluang yang meragukan daripada memaksa masuk saat sinyalnya tidak meyakinkan.
